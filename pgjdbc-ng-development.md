@@ -70,7 +70,7 @@ This helps keeping the history linear, and makes it easier to backport your feat
 
 # Time to Party
 
-Once the feature has been merged to can update your local repository
+Once the feature has been merged to the main repository you can update your local copy
 
 `git checkout develop`
 
@@ -78,7 +78,9 @@ Once the feature has been merged to can update your local repository
 
 `git rebase -i upstream/develop`
 
-and delete your local and remote feature branch
+`git push origin develop`
+
+and delete your remote and local feature branch
 
 `git push origin :feature_develop`
 

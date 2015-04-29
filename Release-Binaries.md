@@ -1,1 +1,1 @@
-[0.0.1-SNAPSHOT](https://github.com/kdubb/pgjdbc-ng/wiki/pgjdbc-ng-0.0.1-SNAPSHOT.jar)
+[0.5](http://impossibl.github.io/pgjdbc-ng/releases/pgjdbc-ng-0.5-complete.jar)

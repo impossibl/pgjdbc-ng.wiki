@@ -59,7 +59,7 @@
 ```
 <module xmlns="urn:jboss:module:1.3" name="com.impossibl.pgjdbc">
   <resources>
-    <resource-root path="pgjdbc-ng-0.5.jar"/>
+    <resource-root path="pgjdbc-ng-0.5-complete.jar"/>
   </resources>
   <dependencies>
     <module name="javax.api"/>

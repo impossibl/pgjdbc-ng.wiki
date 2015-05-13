@@ -1,4 +1,4 @@
-The pgjdbc-ng driver can be added to a Maven project as an dependency by including the following to your pom file:
+The pgjdbc-ng driver can be added to a Maven project as a dependency by including the following to your pom file:
 
 ```xml
       <dependency>

@@ -5,7 +5,7 @@
 <datasource jndi-name="java:jboss/datasources/PGSQLDS" pool-name="PGSQLDS">
    <connection-url>jdbc:pgsql://localhost:5432/test</connection-url>
    <connection-property name="housekeeper">false</connection-property>
-   <connection-property name="parsedSqlCacheSize">0</connection-property>
+   <connection-property name="parsedSqlCacheSize">50</connection-property>
    <connection-property name="preparedStatementCacheSize">0</connection-property>
    <driver>pgsql</driver>
    <security>
@@ -30,7 +30,7 @@
    <xa-datasource-property name="Port">5432</xa-datasource-property>
    <xa-datasource-property name="Database">test</xa-datasource-property>
    <xa-datasource-property name="Housekeeper">false</xa-datasource-property>
-   <xa-datasource-property name="ParsedSqlCacheSize">0</xa-datasource-property>
+   <xa-datasource-property name="ParsedSqlCacheSize">50</xa-datasource-property>
    <xa-datasource-property name="PreparedStatementCacheSize">0</xa-datasource-property>
    <driver>pgsql</driver>
    <security>

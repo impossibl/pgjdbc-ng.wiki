@@ -1,7 +1,9 @@
 The release procedure is now _easy_ and uses Gradle tasks for each step. This ensures each release process is consistent from release to release and removes as much of the user error as possible.
 
-1. Change project `version` by removing SNAPSHOT & update the release notes in `documentation`
-   * Edit `build.gradle.kts` and **commit locally** with relevant version message
+1. Change project `version` by removing SNAPSHOT & update the release notes
+   * Edit `build.gradle.kts`
+   * Update related release notes in `documentation`
+   * **commit locally** with relevant version message
 1. Generate clean tested release build
    * `./gradlew -Prelease=true clean build`
 1. Publish signed artifacts to Maven Central Staging
@@ -14,7 +16,9 @@ The release procedure is now _easy_ and uses Gradle tasks for each step. This en
 1. Publish documentation to Github Pages
    * `./gradlew -Prelease=true documentation:gitPublishPush`
 1. Increment project `version` to **next** SNAPSHOT
-   * Edit `build.gradle.kts` and **commit locally** with relevant version message
+   * Edit `build.gradle.kts`
+   * Create release-notes-<ver>.adoc in `documentation`
+   * **commit locally** with relevant version message
 1. Push versioning commits to origin
    * `git push`
 1. Finalize GitHub release

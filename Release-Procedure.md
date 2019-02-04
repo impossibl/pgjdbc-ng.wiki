@@ -17,7 +17,7 @@ The release procedure is now _easy_ and uses Gradle tasks for each step. This en
    * `./gradlew -Prelease=true documentation:gitPublishPush`
 1. Increment project `version` to **next** SNAPSHOT
    * Edit `build.gradle.kts`
-   * Create release-notes-<ver>.adoc in `documentation`
+   * Create `release-notes-<ver>.adoc` in `documentation`
    * **commit locally** with relevant version message
 1. Push versioning commits to origin
    * `git push`

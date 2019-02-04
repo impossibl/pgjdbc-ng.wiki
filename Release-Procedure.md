@@ -1,6 +1,6 @@
 The release procedure is now _easy_ and uses Gradle tasks for each step. This ensures each release process is consistent from release to release and removes as much of the user error as possible.
 
-1. Change project `version` by removing SNAPSHOT
+1. Change project `version` by removing SNAPSHOT & update the release notes in `documentation`
    * Edit `build.gradle.kts` and **commit locally** with relevant version message
 1. Generate clean tested release build
    * `./gradlew -Prelease=true clean build`

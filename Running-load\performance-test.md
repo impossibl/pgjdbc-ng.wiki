@@ -23,8 +23,8 @@ The source template database needs to be created and filled with initial data us
 ```bash
 cd tools
 psql -c "CREATE DATABASE loadtest_src"
-psql -f tools/std/ddl.sql loadtest_src
-psql -f tools/std/data.sql loadtest_src
+psql -f std/ddl.sql loadtest_src
+psql -f std/data.sql loadtest_src
 ```
 
 ## Load Test Execution

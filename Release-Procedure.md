@@ -5,7 +5,7 @@ The release procedure is now _easy_ and uses Gradle tasks for each step. This en
    * Update related release notes in `documentation`
    * **commit locally** with relevant version message
 1. Generate clean tested release build
-   * `./gradlew -Prelease=true clean build`
+   * `./gradlew -Prelease=true clean build uberJar`
 1. **CHECK SIZE OF PRODUCTS**
    * Uber jars should be _larger_ than regular jars.
    * Jars should be of comparable sizes to previous releases.

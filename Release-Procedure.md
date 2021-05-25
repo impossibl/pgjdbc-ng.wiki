@@ -20,6 +20,7 @@ The release procedure is now _easy_ and uses Gradle tasks for each step. This en
    * Download `pgjdbc-ng-all-<ver>.jar` from staging repository
    * Run simple verifier against a running server:
    * * `verify/run.sh <location to downloaded jar> <connection string>`
+   * * * If not provided, the connection string defaults to `jdbc:pgsql://test:test@localhost:5432/test`
    * * It should print `Success: PostgreSQL (<server version>)`
 1. Generate GitHub release **draft**
    * `./gradlew -Prelease=true githubRelease`

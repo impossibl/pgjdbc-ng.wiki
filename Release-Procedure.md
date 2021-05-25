@@ -10,8 +10,10 @@ The release procedure is now _easy_ and uses Gradle tasks for each step. This en
    * Uber jars should be _larger_ than regular jars.
    * Jars should be of comparable sizes to previous releases.
 1. **CHECK WRITTEN DOCS**
-   * Must be in `documentation/build/docs/html5`.
-   * * Should have `user-guide` & `release-notes folders
+   * Folders must exist at `documentation/build/docs/html5`:
+   * * `user-guide`
+   * * `release-notes`
+   * Check Both doc pages refer to the version being built.
 1. Publish signed artifacts to Maven Central Staging
    * `./gradlew -Prelease=true publish`
 1. Verify artifacts & release to Maven Central
